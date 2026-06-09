@@ -1,0 +1,6 @@
+D:\MyPoject\0605\CozyIslandMod\obj\Debug\CozyIslandMod.csproj.AssemblyReference.cache
+D:\MyPoject\0605\CozyIslandMod\obj\Debug\CozyIslandMod.csproj.CoreCompileInputs.cache
+D:\MyPoject\0605\CozyIslandMod\bin\Debug\CozyIslandMod.dll
+D:\MyPoject\0605\CozyIslandMod\bin\Debug\CozyIslandMod.pdb
+D:\MyPoject\0605\CozyIslandMod\obj\Debug\CozyIslandMod.dll
+D:\MyPoject\0605\CozyIslandMod\obj\Debug\CozyIslandMod.pdb
