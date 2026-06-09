@@ -1,6 +1,9 @@
-# CozyIslandMod — 舒适小岛多功能修改器
+# CozyIslandMod — 舒舒服服的小岛时光多功能修改器
 
 Cozy Island (PCD) 的 MelonLoader Mod — 游戏内修改面板，按 **F9** 打开。
+
+![menu screenshot](Image/0.png)
+![menu screenshot](Image/0.png)
 
 ## 安装方法
 
